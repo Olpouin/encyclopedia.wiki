@@ -6,7 +6,8 @@ Let's have a look at database's part of the config :
 		"username": "Username",
 		"password": "Password123"
 }
-``` 
+```
+
 `host` is the host of your database.
 
 `name` is the name of your database.
@@ -26,7 +27,8 @@ try {
 	);
 } catch (Exception $e) {
 	die('Error : '.$e->getMessage());
-}```
+}
+```
 
 **Please name the table where you store the gallery entries "bestiaire".**
 The structure of the table is the following : 
