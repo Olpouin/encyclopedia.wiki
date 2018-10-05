@@ -1,4 +1,4 @@
-The sidenav is a navigation though all the page at the left of the pages.
+The sidenav is a navigation through all the page at the left of the pages.
 
 It can looks like this :
 
