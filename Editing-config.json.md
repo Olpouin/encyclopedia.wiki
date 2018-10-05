@@ -1,4 +1,5 @@
 To make everything easier, I decided to create config.json, where a good part of everything that is seen is editable here.
+I recommend that you install everything, prepare the database and then see what is changed by `config.json`.
 
 Let's start to see all the things that this file changes. First, we have the database. I'll not explain it here, you can go to the [The database](https://github.com/Olpouin/gallery/wiki/The-database) page of the wiki.
 * **Types**
