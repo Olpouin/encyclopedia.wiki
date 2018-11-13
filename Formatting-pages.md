@@ -3,9 +3,6 @@ There are various ways to create a nice and clean page in the gallery. Here is a
 * Titles : `[h1]Title here[/h1]`
 * Sub-category titles : `[h2]Title here[/h2]`
 * Italic text : `[i]Italic text here[/i]`
-* Paragraph : `[p]Text of the paragraph here.` _Note : Every text **should** be placed in a paragraph, except titles._
-* Line break : `[br]`
-* Large space (Paragraph-like) : `[tab]`
 * Image : `![Description of the image](URL)` *Note : You can replace the `!` by a `?` and the image will be shown in the header, useful to choose images shown in embeds.*
 * Quote : `[quote]Text of the quote[author]Author of the quote[/author][/quote]`
 
