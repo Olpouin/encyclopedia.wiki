@@ -1,3 +1,5 @@
+[Page d'aide en français](https://github.com/Olpouin/gallery/wiki/Aide-du-design-de-pages)
+
 There are various ways to create a nice and clean page in the gallery. Here is all the default features, inspired by Markdown & HTML : 
 
 * Titles : `[h1]Title here[/h1]`
