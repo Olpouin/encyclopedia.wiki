@@ -15,4 +15,8 @@ If you wish to contribute, you _must_ follow these rules :
 * **No dependencies on other services :** Anyone should be able to host the gallery anywhere without using any other resources than his own server. If there is dependencies to be added, it has to be optional.
 * **Vanilla JS :** Vanilla JavaScript should be the first choice to do anything to avoid heavy code and keep a fast loading.
 ## Pictures
-![Basic view of the homepage in Night mode.](https://i.imgur.com/gpSh0q3.png) *Basic view of the homepage in Night mode*
+![Basic view of the homepage in Night mode](https://i.imgur.com/gpSh0q3.png) *Basic view of the homepage in Night mode*
+
+![Basic view of the homepage in Day mode](https://i.imgur.com/GKbYsMy.png) *Basic view of the homepage in Day mode*
+
+![Enlarged image interface](https://i.imgur.com/YYFdfR4.png) *Enlarged image interface*
