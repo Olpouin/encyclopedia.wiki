@@ -1,3 +1,5 @@
+**This page is outdated**
+
 To make everything easier, I decided to create config.json, where a good part of everything that is seen is editable here.
 I recommend that you install everything, prepare the database and then see what is changed by `config.json`.
 
