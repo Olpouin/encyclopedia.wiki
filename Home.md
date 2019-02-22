@@ -5,7 +5,7 @@ The gallery is a way to store informations like a Wiki but in an easy way, witho
 ## Navigating through the Gallery
 Finding pages is really easy. You just have a navigation on the left page with every pages created listed here. If you have a lot of pages, you can use the search function on the main page that will look for cards' names and cards' group names. Searching for nothing will show you every cards, it was a bug at first but I though it was a cool feature. So it's no longer a bug, it's a feature.
 ## Editing cards
-Cards in the gallery are really easily editable. Just click on a card to see it and add `&edit` at the end of the URL. It will show you the edition menu. For the website to accept what you send to him, you have to put a password. The owner can define a password per card (which is probably the one you will use) and one main password (which is an "admin" password). You can find help about formatting on the ["Editing a card" page](https://github.com/Olpouin/gallery/wiki/Editing-a-card)
+Cards in the gallery are really easily editable. Just click on "Edit Card" at the bottom. It will show you the edition menu. For the website to accept what you send to him, you have to put a password. The owner can define a password per card (which is probably the one you will use) and one main password (which is an "admin" password). You can find help about formatting on the ["Editing a card" page](https://github.com/Olpouin/gallery/wiki/Editing-a-card)
 ## Parameters
 As there are no accounts, parameters are stored using cookies. Right now, you can only choose day mode or night mode, but probably more will come if I have ideas :)
 # Other informations
